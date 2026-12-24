@@ -1,66 +1,81 @@
 <div align="center">
 
-# 👋 Hi, I'm Md Yeakub Khan
+# Md Yeakub Khan
 
-### Full-Stack Developer from Bangladesh 🇧🇩
+### Laravel Developer — I build business software that companies actually run on
 
-I build practical web applications with **Laravel, PHP, Python and JavaScript** —
-from service-booking systems to attendance and shop management tools.
+Booking systems · Attendance systems · Shop management · Role-based dashboards
 
-[![GitHub followers](https://img.shields.io/github/followers/Yeakubkhan?label=Followers&style=social)](https://github.com/Yeakubkhan)
-[![Profile views](https://komarev.com/ghpvc/?username=Yeakubkhan&color=0e75b6&style=flat)](https://github.com/Yeakubkhan)
+[![Open to work](https://img.shields.io/badge/Open_to_opportunities_in-Bangladesh_🇧🇩-2ea44f?style=for-the-badge)](mailto:mdyeakubkhan768@gmail.com)
+[![Email](https://img.shields.io/badge/Email-mdyeakubkhan768%40gmail.com-blue?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mdyeakubkhan768@gmail.com)
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## 👋 For recruiters & hiring managers
 
-- 🔭 Currently building **[CoolCare](https://github.com/Yeakubkhan/coolcare)** — a service-booking management system with role-based dashboards
-- 🌱 Always learning and improving my full-stack skills
-- 💼 Interested in real-world business software: booking, attendance, inventory and shop systems
-- ⚡ Fun fact: I like turning everyday business problems into simple, clean web apps
+I'm a full-stack developer from **Bangladesh**, looking for a **Laravel / Full-Stack Developer** role.
 
-## 🛠️ Tech Stack
+Most portfolios show landing pages. Mine shows **complete business systems** — login, user roles, permissions, database design, dashboards, payment tracking and tests. The kind of software a service company, school or shop uses every day.
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+- ✅ I build the **whole system**, not just the UI — auth, roles, database, business logic, dashboard
+- ✅ I think about **who is allowed to see what** — permissions enforced on the server, not just hidden buttons
+- ✅ I write **tests** for the important rules, so changes don't break the business
+- ✅ I use **Git & GitHub** properly — clean history, meaningful commits
 
-## 🚀 Featured Projects
+## 🚀 Featured project: CoolCare
 
-| Project | Description | Tech |
+**[CoolCare](https://github.com/Yeakubkhan/coolcare)** — a service-booking management system for a repair/service business, built with **Laravel 13, Blade, Tailwind CSS and MySQL**.
+
+What makes it more than a CRUD app:
+
+- 👥 **4 separate role dashboards** — Super Admin, Admin, Staff and Technician each see a different app
+- 🔐 **Real permission rules** — Staff can assign technicians but can never see money figures (enforced server-side); Technicians see only their own jobs
+- 💰 **Payment tracking** — bill, paid and due amount per job, recorded by the technician on site
+- 🗑️ **Soft delete + Trash** — only the Super Admin can restore deleted records
+- 🧪 **36 automated tests passing** — role permissions and booking rules are covered
+
+> Demo logins for every role are in the [CoolCare README](https://github.com/Yeakubkhan/coolcare#readme) — try it as Staff and as Technician to see the permission system working.
+
+## 🧩 More projects
+
+| Project | What it is | What it proves |
 | --- | --- | --- |
-| ❄️ **[CoolCare](https://github.com/Yeakubkhan/coolcare)** | Service-booking management system with 4 role-based dashboards (Super Admin, Admin, Staff, Technician), soft-delete & restore, payment tracking | Laravel, Blade, Tailwind CSS, MySQL |
-| 🤖 **[Ai-Attendance](https://github.com/Yeakubkhan/Ai-Attendance)** | AI-powered attendance system | Python |
-| 🎓 **[StudentAttendance](https://github.com/Yeakubkhan/StudentAttendance)** | Student attendance management | Python |
-| 🛍️ **[kidsitemsshop](https://github.com/Yeakubkhan/kidsitemsshop)** | Kids items shop web app | JavaScript |
+| 🤖 **[Ai-Attendance](https://github.com/Yeakubkhan/Ai-Attendance)** | Face-recognition based attendance system | Python, computer-vision module, real-world problem solving |
+| 🎓 **[StudentAttendance](https://github.com/Yeakubkhan/StudentAttendance)** | Student attendance management | Python, data handling, education-sector software |
+| 🛍️ **[kidsitemsshop](https://github.com/Yeakubkhan/kidsitemsshop)** | Kids' items shop web app | JavaScript, e-commerce UI and product flows |
 
-## 📊 GitHub Stats
+## 🏢 What I can build for your company
 
-<div align="center">
+- Service / booking management systems with technician or staff assignment
+- Admin panels with **role-based access control** (who sees money, who doesn't)
+- Attendance systems for schools, offices and training centers
+- Shop / inventory management with payment and due tracking
+- Dashboards and reports your team can understand at a glance
 
-![Yeakub's GitHub stats](https://github-readme-stats.vercel.app/api?username=Yeakubkhan&show_icons=true&theme=tokyonight&hide_border=true)
+## 🛠️ Tech stack
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Yeakubkhan&layout=compact&theme=tokyonight&hide_border=true)
+| Area | Tools |
+| --- | --- |
+| **Backend (main)** | PHP · Laravel · MySQL · REST basics |
+| **Frontend** | Blade · Tailwind CSS · JavaScript · HTML5 · CSS3 |
+| **Also worked with** | Python · Django |
+| **Tools** | Git · GitHub · VS Code · Composer · npm · Vite |
 
-![GitHub streak](https://streak-stats.demolab.com?user=Yeakubkhan&theme=tokyonight&hide_border=true)
+## 🌱 Currently
 
-</div>
+- Improving **CoolCare** and turning it into a product a real service business can deploy
+- Deepening Laravel skills — testing, clean architecture and deployment
 
 ---
 
 <div align="center">
 
-### 🤝 Let's connect and build something useful!
+### 📩 Hiring in Bangladesh? Let's talk.
+
+**[mdyeakubkhan768@gmail.com](mailto:mdyeakubkhan768@gmail.com)**
+
+*I reply fast — and I'd rather show you working software than just a CV.*
 
 </div>
