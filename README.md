@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Yeakub Khan
+# 👋 Hi, I'm Md Yeakub Khan
 
 ### Full-Stack Developer from Bangladesh 🇧🇩
 
