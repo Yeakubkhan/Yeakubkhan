@@ -36,7 +36,7 @@ What makes it more than a CRUD app:
 - 🗑️ **Soft delete + Trash** — only the Super Admin can restore deleted records
 - 🧪 **36 automated tests passing** — role permissions and booking rules are covered
 
-> Demo logins for every role are in the [CoolCare README](https://github.com/Yeakubkhan/coolcare#readme) — try it as Staff and as Technician to see the permission system working.
+> ▶️ **Live demo: https://coolcare-demo.onrender.com** (free hosting — first load can take ~1 minute to wake up). Demo logins for every role are in the [CoolCare README](https://github.com/Yeakubkhan/coolcare#readme) — try it as Staff and as Technician to see the permission system working.
 
 ## 🧩 More projects
 
